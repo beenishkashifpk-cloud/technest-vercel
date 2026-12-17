@@ -1,0 +1,11 @@
+{
+  "functions": {
+    "api/*.php": { "runtime": "vercel-php@0.7.3" }
+  },
+  "routes": [
+    { "src": "/", "dest": "/api/index.php" },
+    { "src": "/login", "dest": "/api/login.php" },
+    { "src": "/dashboard", "dest": "/api/dashboard.php" },
+    { "src": "/logout", "dest": "/api/logout.php" }
+  ]
+}
